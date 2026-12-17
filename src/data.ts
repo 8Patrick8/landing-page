@@ -40,7 +40,7 @@ const content: Content = {
     "Lorem ipsum dolor sit amet, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
   heroButtonLabel: "sign up",
 
-  infoHeading: "information heading",
+  infoHeading: "What we offer",
   infoCards: [
     {
       alt: "image1",
